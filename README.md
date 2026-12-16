@@ -1,8 +1,8 @@
 # Rotary Inverted Pendulum — Modeling, PD, LQR and Swing-Up
 
-Mathematical modeling, Simulink simulation, and experimental control of a **Quanser QUBE-Servo 3 rotary inverted pendulum**, developed for **ELE 443 — Control Systems Lab, Fall 2026, Lebanese American University**.
+Mathematical modeling, Simulink simulation, and experimental control of a **Quanser QUBE-Servo 3 rotary inverted pendulum**.
 
-**Authors:** Jean Paul Zammar and Christopher Issa.
+**Author:** Jean Paul Zammar
 
 The project progresses from a nonlinear mechanical model to upright and downward linearizations, PD and LQR balancing controllers, reference-tracking and disturbance-rejection simulations, hardware experiments, and energy-based swing-up with switching to LQR near upright.
 
@@ -207,7 +207,7 @@ The arm derivative change reduced simulated peak excursions, with a longer settl
 The LQR minimizes:
 
 $$
-J=\int_0^\infty(x^TQx+RV_m^2)\,dt,\qquad Q=\operatorname{diag}(25,100,1,1),\quad R=1.
+J=\int_0^\infty(x^TQx+RV_m^2)\,dt,\qquad Q=\mathrm{diag}(25,100,1,1),\quad R=1.
 $$
 
 The zero-reference law is $V_m=-Kx$. The implemented reference form is $V_m=K(x_{\mathrm{ref}}-x)$, with an arm-position target and zero pendulum/velocity targets.
