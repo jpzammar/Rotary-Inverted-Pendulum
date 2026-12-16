@@ -154,6 +154,7 @@ A_{\mathrm{up}}=\begin{bmatrix}
 0&149.27510&-12.30702&-0.49149\\
 0&261.60911&-12.16392&-0.86136
 \end{bmatrix},\qquad
+$$
 
 $$
 B_{\mathrm{up}}=
@@ -200,6 +201,7 @@ A_{\mathrm{down}}=\begin{bmatrix}
 0&149.27510&-12.30702&0.49149\\
 0&-261.60911&12.16392&-0.86136
 \end{bmatrix},\qquad
+$$
 
 $$
 B_{\mathrm{down}}=
