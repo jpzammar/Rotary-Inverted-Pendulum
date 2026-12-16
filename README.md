@@ -239,14 +239,14 @@ $$
 Thus $E=-2\gamma$ at rest downward and $E=0$ at rest upright. This is a simplified pendulum-energy estimate, not the complete coupled mechanical energy.
 
 $$
-s=\operatorname{sign}(\dot\alpha\cos\alpha),\qquad
+s=\mathrm{sign}(\dot\alpha\cos\alpha),\qquad
 V_E=-\mathrm{sw\_sign}\,\mu E s.
 $$
 
 If $s=0$, the implementation replaces it with 1 to initiate motion. After limiting $V_E$ to ±5 V, it adds arm centering and clamps the total command:
 
 $$
-V_m=\operatorname{sat}_{\pm10}\!\left(\operatorname{sat}_{\pm5}(V_E)-k_c\theta\right).
+V_m=\mathrm{sat}_{\pm10}\!\left(\mathrm{sat}_{\pm5}(V_E)-k_c\theta\right).
 $$
 
 | Parameter | Submitted value |
@@ -343,10 +343,3 @@ Run `init_project.m`, open the selected hardware model, and verify the QUARC tar
 - Hardware comparisons lack identical recorded references and raw time-series logs for a controlled numerical benchmark.
 - The archive contains report/presentation figures but no standalone demonstration video or complete exported experiment dataset.
 - Swing-up capture could be improved by considering angular velocity and switching hysteresis in addition to angle.
-
-## References and attribution
-
-- Final ELE 443 project report and presentation included above: project-specific derivation, settings, and observations.
-- [Quanser QUBE-Servo 3 User Manual, Table 2.2](https://www.made-for-science.com/en/quanser/?df=made-for-science-quanser-qube-servo-3-usermanual.pdf): hardware parameters; manufacturer-authored manual hosted by a distributor.
-- ELE 443 course project brief: assignment objectives and specified damping values. The original handout is not redistributed here.
-- Hardware diagrams use Quanser QUARC blocks and contain pre-existing template metadata. Their presence does not imply that the underlying libraries or template framework were authored by this project's team. Third-party tools retain their respective ownership and licensing terms.
