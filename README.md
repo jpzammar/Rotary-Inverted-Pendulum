@@ -8,6 +8,10 @@ The project progresses from a nonlinear mechanical model to upright and downward
 
 The report records upright balancing on hardware and successful swing-up. Sustained automatic capture and balancing after swing-up is not established by the supplied evidence. Simulation results and hardware observations are distinguished below.
 
+**Demo Video Balance + Swing Up:**
+
+https://youtube.com/shorts/xU9LrCbsrbI
+
 ## Project contents
 
 | File or folder | Purpose |
