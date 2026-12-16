@@ -12,7 +12,7 @@ The report records upright balancing on hardware and successful swing-up. Sustai
 
 | File or folder | Purpose |
 | --- | --- |
-| [Control_Project_Report.docx](Control_Project_Report.docx) | Final report with derivation, model diagrams, plots, tuning, and experimental discussion |
+| [Control_Project_Report.docx](Report_Control_Project.docx) | Final report with derivation, model diagrams, plots, tuning, and experimental discussion |
 | [QUBE_Servo3_Final_Project.pptx](QUBE_Servo3_Final_Project.pptx) | Final project presentation |
 | [docs/notation.md](docs/notation.md) | Coordinates, units, inertia definitions, and assumptions |
 | [docs/modeling.md](docs/modeling.md) | Detailed derivation and both equilibrium linearizations |
