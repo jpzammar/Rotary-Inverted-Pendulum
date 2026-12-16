@@ -154,11 +154,31 @@ A_{\mathrm{up}}=\begin{bmatrix}
 0&149.27510&-12.30702&-0.49149\\
 0&261.60911&-12.16392&-0.86136
 \end{bmatrix},\qquad
-B_{\mathrm{up}}=\begin{bmatrix}0\\0\\55.96005\\55.30935\end{bmatrix}.
+
+$$
+B_{\mathrm{up}}=
+\begin{bmatrix}
+0 \\
+0 \\
+55.96005 \\
+55.30935
+\end{bmatrix}
 $$
 
 $$
-C=\begin{bmatrix}1&0&0&0\\0&1&0&0\end{bmatrix},\qquad D=\begin{bmatrix}0\\0\end{bmatrix}.
+C=
+\begin{bmatrix}
+1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0
+\end{bmatrix}
+$$
+
+$$
+D=
+\begin{bmatrix}
+0 \\
+0
+\end{bmatrix}
 $$
 
 The positive gravitational term reflects upright instability. The linear model describes local motion and does not validate behavior over a full swing-up trajectory.
@@ -180,7 +200,15 @@ A_{\mathrm{down}}=\begin{bmatrix}
 0&149.27510&-12.30702&0.49149\\
 0&-261.60911&12.16392&-0.86136
 \end{bmatrix},\qquad
-B_{\mathrm{down}}=\begin{bmatrix}0\\0\\55.96005\\-55.30935\end{bmatrix}.
+
+$$
+B_{\mathrm{down}}=
+\begin{bmatrix}
+0 \\
+0 \\
+55.96005 \\
+-55.30935
+\end{bmatrix}
 $$
 
 $C$ and $D$ retain the same dimensions and entries, but the second output is $\delta$. Recover the absolute angle with $\alpha=\pi+\delta$.
