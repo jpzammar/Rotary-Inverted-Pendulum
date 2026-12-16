@@ -365,18 +365,41 @@ $$
 Read off the coefficient of each state in each equation:
 
 $$
-A=\begin{bmatrix}
-0&0&1&0\\0&0&0&1\\
-0&h\gamma/\Delta&-J_pb_{\rm eff}/\Delta&-hb_p/\Delta\\
-0&J_a\gamma/\Delta&-hb_{\rm eff}/\Delta&-J_ab_p/\Delta
-\end{bmatrix},\qquad
-B=\begin{bmatrix}0\\0\\J_pk_t/(R_m\Delta)\\hk_t/(R_m\Delta)\end{bmatrix}.
+A_{\mathrm{up}}=
+\begin{bmatrix}
+0 & 0 & 1 & 0 \\
+0 & 0 & 0 & 1 \\
+0 & h\gamma/\Delta & -J_pb_{\mathrm{eff}}/\Delta & -hb_p/\Delta \\
+0 & J_a\gamma/\Delta & -hb_{\mathrm{eff}}/\Delta & -J_ab_p/\Delta
+\end{bmatrix}
+$$
+
+$$
+B_{\mathrm{up}}=
+\begin{bmatrix}
+0 \\
+0 \\
+55.96005 \\
+55.30935
+\end{bmatrix}
 $$
 
 For measured angle outputs y = [theta, alpha]^T:
 
 $$
-C=\begin{bmatrix}1&0&0&0\\0&1&0&0\end{bmatrix},\qquad D=\begin{bmatrix}0\\0\end{bmatrix}.
+C=
+\begin{bmatrix}
+1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0
+\end{bmatrix}
+$$
+
+$$
+D=
+\begin{bmatrix}
+0 \\
+0
+\end{bmatrix}
 $$
 
 C selects the measured angle states. D is zero because voltage does not instantaneously change position. The zero first column of A reflects rotational symmetry: arm heading itself does not enter these motion equations.
@@ -401,12 +424,23 @@ $$
 Thus:
 
 $$
-A_{\mathrm{down}}=\begin{bmatrix}
-0&0&1&0\\0&0&0&1\\
-0&h\gamma/\Delta&-J_pb_{\mathrm{eff}}/\Delta&hb_p/\Delta\\
-0&-J_a\gamma/\Delta&hb_{\mathrm{eff}}/\Delta&-J_ab_p/\Delta
-\end{bmatrix},\quad
-B_{\mathrm{down}}=\begin{bmatrix}0\\0\\J_pk_v/\Delta\\-hk_v/\Delta\end{bmatrix}.
+A_{\mathrm{down}}=
+\begin{bmatrix}
+0 & 0 & 1 & 0 \\
+0 & 0 & 0 & 1 \\
+0 & h\gamma/\Delta & -J_pb_{\mathrm{eff}}/\Delta & hb_p/\Delta \\
+0 & -J_a\gamma/\Delta & hb_{\mathrm{eff}}/\Delta & -J_ab_p/\Delta
+\end{bmatrix}
+$$
+
+$$
+B_{\mathrm{down}}=
+\begin{bmatrix}
+0 \\
+0 \\
+55.96005 \\
+-55.30935
+\end{bmatrix}
 $$
 
 Here $k_v=k_t/R_m$. The angle-output matrices remain $C$ and $D$, but the second output is now $\delta$, not the absolute angle $\alpha$. Recover the latter using $\alpha=\pi+\delta$.
