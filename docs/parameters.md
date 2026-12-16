@@ -62,12 +62,24 @@ With $\delta=\alpha-\pi$, use the downward state order $[\theta,\delta,\dot\thet
 For two angle outputs:
 
 $$
-C=\begin{bmatrix}1&0&0&0\\0&1&0&0\end{bmatrix},\qquad D=\begin{bmatrix}0\\0\end{bmatrix}.
+C=
+\begin{bmatrix}
+1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0
+\end{bmatrix}
+$$
+
+$$
+D=
+\begin{bmatrix}
+0 \\
+0
+\end{bmatrix}
 $$
 
 For full-state simulation output, use `C_states=eye(4)` and `D_states=zeros(4,1)`.
 
-With $Q=\operatorname{diag}(25,100,1,1)$ and $R=1$, an independent continuous Riccati calculation using the unrounded coefficients gives approximately:
+With $Q=\mathrm{diag}(25,100,1,1)$ and $R=1$, an independent continuous Riccati calculation using the unrounded coefficients gives approximately:
 
 $$
 K=\begin{bmatrix}-5&46.77382877&-2.38586945&4.06158693\end{bmatrix}.
